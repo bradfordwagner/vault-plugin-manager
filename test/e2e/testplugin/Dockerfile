@@ -2,7 +2,7 @@
 #   /plugin/foo  -> read by the OCI fetcher (source.image + source.path)
 #   /www/foo     -> served over HTTP by busybox httpd (source.url)
 # Context is this directory: docker build test/e2e/testplugin
-FROM golang:1.26 AS build
+FROM golang:1.27 AS build
 WORKDIR /src
 COPY . .
 RUN CGO_ENABLED=0 GOOS=linux go build -o /out/foo .

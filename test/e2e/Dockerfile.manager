@@ -1,6 +1,6 @@
 # Builds the vault-plugin-manager image for e2e (kind-loaded, chart-installed).
 # Context is the repo root: docker build -f test/e2e/Dockerfile.manager .
-FROM golang:1.26 AS build
+FROM golang:1.27 AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
