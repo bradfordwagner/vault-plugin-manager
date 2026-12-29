@@ -7,7 +7,7 @@ WORKDIR /src
 COPY . .
 RUN CGO_ENABLED=0 GOOS=linux go build -o /out/foo .
 
-FROM busybox:1.36
+FROM busybox:1.38
 COPY --from=build /out/foo /plugin/foo
 COPY --from=build /out/foo /www/foo
 EXPOSE 8080
