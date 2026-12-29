@@ -3,6 +3,7 @@
   "extends": [
     "github>bradfordwagner/renovate"
   ],
+  "ignorePaths": ["**/node_modules/**", "**/vendor/**"],
   "customManagers": [
     {
       "description": "Newest entry of a version matrix; may move to a new minor or major",
